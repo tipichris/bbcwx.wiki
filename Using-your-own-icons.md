@@ -1,9 +1,9 @@
 # User defined icons
 
-If you wish to use your own icons you can place them in the icons/user directory. Icons can be PNG or SVG format, and possibly others too. A good choice of size is about 256px, though if you don't use the desklet at large zooms you could reduce this somewhat (the large current conditions icon is displayed at 170px high at 1.0x zoom).
+If you wish to use your own icons you can place them in the `icons/user` directory. Icons can be PNG or SVG format, and possibly others too. A good choice of size is about 256px, though if you don't use the desklet at large zooms you could reduce this somewhat (the large current conditions icon is displayed at 170px high at 1.0x zoom).
 
 ## iconmeta.json
-The file iconmeta.json contains information about the icon set that the desklet needs. You will probably need to edit this - it must be valid JSON so pay careful attention to the commas! Defaults will be applied if the file is missing or can not be parsed. The format is:
+The file `iconmeta.json` contains information about the icon set that the Weather Desklet needs. You will probably need to edit this - it must be valid JSON so pay careful attention to the commas! Defaults will be applied if the file is missing or can not be parsed. The format is:
 
       {
           "ext": "png", 
@@ -16,8 +16,8 @@ The file iconmeta.json contains information about the icon set that the desklet 
       }
 
 ### ext
-the file extension used for the icon filenames, without the dot. png and
-svg are known to work. The default if the file is missing is "png".
+the file extension used for the icon filenames, without the dot. `png` and
+`svg` are known to work. The default if the file is missing is `png`.
 
 ### aspect
 The aspect ratio of the icons, ie the width divided by the height. For 
@@ -70,7 +70,7 @@ it, so displays 47.png from the default icon set.
 
 ## Checking your icon set
 
-The file icons.html displays all the icon sets, including the user defined
+The file `icons.html` displays all the icon sets, including the user defined
 set, alongside the codes and descriptions. It honours the mapping. Please
 note that it doesn't display fallback to the default icon set - missing
 icons / mappings will appear as blank spaces.
