@@ -73,4 +73,6 @@ it, so displays 47.png from the default icon set.
 The file icons.html displays all the icon sets, including the user defined
 set, alongside the codes and descriptions. It honours the mapping. Please
 note that it doesn't display fallback to the default icon set - missing
-icons / mappings will appear as blank spaces
+icons / mappings will appear as blank spaces.
+
+See also the [list of icon codes](Icon-code-meanings)
