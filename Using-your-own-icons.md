@@ -5,15 +5,15 @@ If you wish to use your own icons you can place them in the icons/user directory
 ## iconmeta.json
 The file iconmeta.json contains information about the icon set that the desklet needs. You will probably need to edit this - it must be valid JSON so pay careful attention to the commas! Defaults will be applied if the file is missing or can not be parsed. The format is:
 
-`{`
-    `"ext": "png", `
-    `"aspect": 1,`
-    `"map" : {`
-      `"01" : "03",`
-      `"02" : "03",`
-      `"26d" : "26"`
-    `}`
-`}`
+      {
+          "ext": "png", 
+          "aspect": 1,
+          "map" : {
+            "01" : "03",
+            "02" : "03",
+            "26d" : "26"
+          }
+      }
 
 ### ext
 the file extension used for the icon filenames, without the dot. png and
@@ -33,9 +33,10 @@ selected. The map object is useful for avoiding have multiple copies of the
 same icon, each with a different name. It can also be used to allow you 
 keep descriptive filenames, rather than codes. For example, rather than
 name an icon for fog 20.png, name it fog.png and include
-`  "map" : {`
-    `"20" : "fog"`
-  `}`
+
+    "map" : {
+      "20" : "fog"
+    }
 
 ## How icons are selected
 
