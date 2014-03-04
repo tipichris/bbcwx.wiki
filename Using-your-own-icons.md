@@ -3,11 +3,12 @@
 If you wish to use your own icons you can place them in the `icons/user` directory. Icons can be PNG or SVG format, and possibly others too. A good choice of size is about 256px, though if you don't use the desklet at large zooms you could reduce this somewhat (the large current conditions icon is displayed at 170px high at 1.0x zoom).
 
 ## iconmeta.json
-The file `iconmeta.json` contains information about the icon set that the Weather Desklet needs. You will probably need to edit this - it must be valid JSON so pay careful attention to the commas! Defaults will be applied if the file is missing or can not be parsed. The format is:
+The file `iconmeta.json` contains information about the icon set that the Weather Desklet needs. You will probably need to edit this - it must be valid JSON so pay careful attention to the commas! Defaults will be applied if the file is missing or can not be parsed, or if any values are missing. The format is:
 
       {
           "ext": "png", 
           "aspect": 1,
+          "adjust": 0.9,
           "map" : {
             "01" : "03",
             "02" : "03",
@@ -23,6 +24,17 @@ the file extension used for the icon filenames, without the dot. `png` and
 The aspect ratio of the icons, ie the width divided by the height. For 
 square icons this will be 1. For icons that are 170px wide and 120px high
 this will be 1.4167. The default if the file is missing is 1.
+
+## adjust
+A value to adjust the size of the icon by. The value represents the 
+proportion of the container size that the icon should be scaled to. It is
+useful in cases of icon sets that have no inbuilt padding - the design 
+comes right to the edge of the image file. By setting this value to, for
+example, 0.88 then the icon will be made slightly smaller than its 
+container, and displayed in the centre of the container. The size of 
+the large current conditions icon container at 1.0x zoom is 170px. With
+a value of adjust of 0.88 the icon will be scaled to about 150px, leaving
+10px of space all around it. The default value is 1.
 
 ### map
 map is a javascript object that maps the codes used by the Weather 
