@@ -18,12 +18,12 @@ The file `iconmeta.json` contains information about the icon set that the Weathe
 
 ### ext
 the file extension used for the icon filenames, without the dot. `png` and
-`svg` are known to work. The default if the file is missing is `png`.
+`svg` are known to work. The default is `png`.
 
 ### aspect
 The aspect ratio of the icons, ie the width divided by the height. For 
 square icons this will be 1. For icons that are 170px wide and 120px high
-this will be 1.4167. The default if the file is missing is 1.
+this will be 1.4167. The default is 1 (ie square icons).
 
 ### adjust
 A value to adjust the size of the icon by. The value represents the 
@@ -34,12 +34,12 @@ example, 0.88 then the icon will be made slightly smaller than its
 container, and displayed in the centre of the container. The size of 
 the large current conditions icon container at 1.0x zoom is 170px. With
 a value of adjust of 0.88 the icon will be scaled to about 150px, leaving
-10px of space all around it. The default value is 1.
+10px of space all around it. The default value is 1 (ie do not adjust).
 
 ### map
 map is a javascript object that maps the codes used by the Weather 
-Desklet to icon file names (without the extension). The default if the file
-is missing is empty, which means no mapping, file names are expected to
+Desklet to icon file names (without the extension). The default is empty, 
+which means no mapping, file names are expected to
 match Weather Desklet codes. See below for more details on how icons are 
 selected. The map object is useful for avoiding have multiple copies of the
 same icon, each with a different name. It can also be used to allow you 
