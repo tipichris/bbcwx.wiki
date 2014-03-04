@@ -30,13 +30,14 @@ this will be 1.4167. The default is 1 (ie square icons).
 ### adjust
 A value to adjust the size of the icon by. The value represents the 
 proportion of the container size that the icon should be scaled to. It is
-useful in cases of icon sets that have no inbuilt padding - the design 
+useful in cases of icon sets that have no inbuilt padding, ie the design 
 comes right to the edge of the image file. By setting this value to, for
 example, 0.88 then the icon will be made slightly smaller than its 
 container, and displayed in the centre of the container. The size of 
 the large current conditions icon container at 1.0x zoom is 170px. With
 a value of adjust of 0.88 the icon will be scaled to about 150px, leaving
 10px of space all around it. The default value is 1 (ie do not adjust).
+Note that values of greater than 1 will have no effect.
 
 ### map
 map is a javascript object that maps the codes used by the Weather 
@@ -76,8 +77,8 @@ For code 01 the desklet displays 03.png, because 01 maps to 03.
 
 For code 39 there is no map, so the Weather Desklet displays 39.png. 
 
-For code 02 the map says display 03.png, so this is what happens. The 
-presence of a file named 02.png is ignored. 
+Code 02 maps to 03, so 03.png is displayed. The presence of a file 
+named 02.png is ignored. 
 
 For code 47 the desklet attempts to display 47.png, but can not find 
 it, so displays 47.png from the default icon set.
