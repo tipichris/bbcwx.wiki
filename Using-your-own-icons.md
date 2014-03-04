@@ -25,7 +25,7 @@ The aspect ratio of the icons, ie the width divided by the height. For
 square icons this will be 1. For icons that are 170px wide and 120px high
 this will be 1.4167. The default if the file is missing is 1.
 
-## adjust
+### adjust
 A value to adjust the size of the icon by. The value represents the 
 proportion of the container size that the icon should be scaled to. It is
 useful in cases of icon sets that have no inbuilt padding - the design 
