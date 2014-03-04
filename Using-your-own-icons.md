@@ -2,6 +2,8 @@
 
 If you wish to use your own icons you can place them in the `icons/user` directory. Icons can be PNG or SVG format, and possibly others too. A good choice of size is about 256px, though if you don't use the desklet at large zooms you could reduce this somewhat (the large current conditions icon is displayed at 170px high at 1.0x zoom).
 
+Changes to the icons in `icons/user` take effect at the next refresh. Changes to `iconmeta.json` (see below) take effect when there is change to the Weather Desklet's configuration that affects styling. 
+
 ## iconmeta.json
 The file `iconmeta.json` contains information about the icon set that the Weather Desklet needs. You will probably need to edit this - it must be valid JSON so pay careful attention to the commas! Defaults will be applied if the file is missing or can not be parsed, or if any values are missing. The format is:
 
