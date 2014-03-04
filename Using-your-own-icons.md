@@ -41,8 +41,8 @@ map is a javascript object that maps the codes used by the Weather
 Desklet to icon file names (without the extension). The default is empty, 
 which means no mapping, file names are expected to
 match Weather Desklet codes. See below for more details on how icons are 
-selected. The map object is useful for avoiding have multiple copies of the
-same icon, each with a different name. It can also be used to allow you 
+selected. The map object is useful for avoiding having to have multiple copies of the
+same icon, each with a different name. It can also be used to allow you to
 keep descriptive filenames, rather than codes. For example, rather than
 name an icon for fog 20.png, name it fog.png and include
 
