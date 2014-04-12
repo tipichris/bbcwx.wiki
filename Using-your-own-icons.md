@@ -5,7 +5,7 @@ If you wish to use your own icons you can place them in the `icons/user` directo
 Changes to the icons in `icons/user` take effect at the next refresh. Changes to `iconmeta.json` (see below) take effect when there is change to the Weather Desklet's configuration that affects styling. 
 
 ## iconmeta.json
-The file `iconmeta.json` contains information about the icon set that the Weather Desklet needs. You will probably need to create and edit this - it must be valid JSON so pay careful attention to the commas! The file `iconmeta.json.dist` provides a template that you can copy to `iconmeta.json`. Default values will be applied if the file is missing or can not be parsed, or if any values are missing. 
+The file `iconmeta.json` contains information about the icon set that the Weather Desklet needs. You will probably need to create and edit this - it must be valid JSON so pay careful attention to the commas! The file `iconmeta.json.dist` provides a template that you can copy to `iconmeta.json`. You can also find various examples in the [extra](https://github.com/tipichris/bbcwx/tree/master/extra) directory. Default values will be applied if the file is missing or can not be parsed, or if any values are missing. 
 
 The format is:
 
