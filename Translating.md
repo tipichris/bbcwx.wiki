@@ -1,8 +1,8 @@
-# Translating the Weather Desklet
+## Translating the Weather Desklet
 We need help to translate the Weather Desklet into other languages! If the messages from the desklet aren't available in your language, you could help!
 
 
-## Translating the Weather Desklet into your language
+### Translating the Weather Desklet into your language
 Messages in the Weather Desklet actually have two sources (see [below](#where-the-messages-come-from)). The instructions here are about translating the labels (eg 'Wind', 'Humidity') and units ('mph', '&deg;C' etc), the text in the settings dialogue and forecasts from the BBC, Yahoo! and Weather.com. Translations of forecasts from other services are provided by the service itself.
 
 Cinnamon desklets use gettext for translations. Language files are in the `/po` directory within the desklet. You will be creating a po file for your language, based on a template. The translation template is named `bbcwx@oak-wood.co.uk.pot`. 
@@ -75,7 +75,7 @@ cinnamon-json-makepot -r
 
 When you're happy with your translation, send your .po file to me, or create a pull request, and I can release it! 
 
-## Where the messages come from
+### Where the messages come from
 Here's a note about where the messages in the Weather Desklet come from...
 
 Messages have two sources. The descriptive forecasts come from whichever service is providing the data (this depends on how you have configured the desklet). The labels, like 'Wind' and 'Humidity' come the desklet itself, as does all the text in the settings dialogue.
