@@ -70,11 +70,11 @@ following process:
 An example:
 You have the following map:
 
-          "map" : {
-            "01" : "03",
-            "02" : "03",
-            "26d" : "26"
-          }
+    "map" : {
+      "01" : "03",
+      "02" : "03",
+      "26d" : "26"
+    }
 
 
 
