@@ -68,7 +68,17 @@ following process:
   default icon set and repeat the process
   
 An example:
-You have the map shown above. In your directory you have files:
+You have the following map:
+
+          "map" : {
+            "01" : "03",
+            "02" : "03",
+            "26d" : "26"
+          }
+
+
+
+In your directory you have files:
 
 * 02.png
 * 03.png
