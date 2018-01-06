@@ -94,6 +94,7 @@ Some services provide translations of their forecasts into several languages. Wh
 * [Weather Underground](http://www.wunderground.com/weather/api/d/docs?d=language-support&MR=1)
 * [World Weather Online](http://www.worldweatheronline.com/weather-api-multilingual.aspx)
 * [Forecast.io](https://developer.forecast.io/docs/v2)
+* [APIXU](https://www.apixu.com/doc/request.aspx)
 
 The other services supported by the desklet do not provide translated forecasts, but we've done our best to support translating the forecasts from these services within the desklet itself:
 
